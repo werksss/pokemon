@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/307018899620916724-removebg-preview.png">
+        </div>
+    </header>
+    <main>
+        <select class="btn" id="limit">
+            <option value="6">6</option>
+            <option value="10" selected>10</option>
+            <option value="20">20</option>
+            <option value="1300">1300</option>
+        </select>
+
+        <div id="result"></div>
+        <nav id="nav">
+            <button id="prev" class="btn" onclick="prev()">Prev</button>
+            <div id="page"></div>
+            <button id="next" class="btn" onclick="next()">Next</button>
+        </nav>
+    </main>
+</body>
+
+</html>

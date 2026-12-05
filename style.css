@@ -1,0 +1,118 @@
+body {
+    background: url(img/8e493fd9ea8b48e4b9521aa97d27b240.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 97vh;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.search-form {
+    display: flex;
+    justify-content: center;
+    padding: 2rem 3rem;
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid black;
+    border-radius: 5rem;
+}
+
+#search {
+    font-size: 32px;
+    border: none;
+    background: none;
+    outline: none;
+    border-bottom: 2px solid rgb(0, 0, 0);
+}
+
+#search::placeholder {
+    color: black;
+}
+
+#submit {
+    border: none;
+    background: none;
+    font-size: 32px;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.pokemon {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 3rem;
+    background: white;
+    border: 3px solid black;
+    border-radius: 5rem;
+    min-width: 200px;
+    color: black;
+}
+
+.pokemon img {
+    width: 100%;
+}
+
+.pokemon p,
+li {
+    font-size: 23px;
+}
+
+.pokemon h1 {
+    font-size: 40px;
+}
+
+select,
+.btn {
+    display: flex;
+    justify-content: center;
+    padding: 1rem 2rem;
+    background: white;
+    border: 3px solid black;
+    border-radius: 5rem;
+    font-size: 25px;
+    gap: 15px;
+}
+
+#nav {
+    display: flex;
+    margin-top: 15px;
+    gap: 15px;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 1rem 2rem;
+    border-radius: 5rem;
+}
+
+.pokemonList {
+    list-style: none;
+    padding: 10px;
+    /* display: flex;
+    flex-direction: column;
+    align-items: center; */
+    width: 400px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 15px;
+}
+
+.pokemonList li {
+    display: flex;
+    justify-content: center;
+    padding: 0.5rem 2rem;
+    background: white;
+    border: 3px solid black;
+    border-radius: 5rem;
+    font-size: 20px;
+    gap: 10px;
+    /* width: 100%; */
+}
